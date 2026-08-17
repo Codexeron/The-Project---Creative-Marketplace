@@ -1,0 +1,123 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Creative global marketplace"><link rel="icon" type="image/svg+xml" href="assets/favicon.svg"><title>Creative · Global Marketplace</title><link rel="stylesheet" href="assets/style.css"></head><body><div class="topbar"><div class="container"><span>🌍 Global Marketplace · Güvenli alışveriş</span><select id="language" class="lang" onchange="setLang(this.value)"><option value="tr">🇹🇷 Türkçe</option><option value="en">🇬🇧 English</option><option value="de">🇩🇪 Deutsch</option><option value="fr">🇫🇷 Français</option></select></div></div>
+<header class="header"><div class="container head"><a href="index.html"><img class="logo" src="assets/logo.svg" alt="Creative"></a><div class="search"><input data-i18n-placeholder="search" placeholder="Ürün, mağaza veya kategori ara..."><button>⌕</button></div><div class="head-actions"><a class="icon-btn hide-sm" href="account.html">♙ <span data-i18n="dashboard">Hesabım</span></a><a class="icon-btn" href="cart.html">🛒 <span data-i18n="cart">Sepet</span> (<b data-cart-count>0</b>)</a><a class="primary hide-sm" href="login.html" data-i18n="login">Giriş Yap</a></div></div></header>
+<nav class="nav marketplace-nav">
+  <div class="container nav-inner">
+    <div class="mega-wrap">
+      <button class="mega-trigger" type="button" aria-expanded="false" aria-controls="megaMenu">
+        <span class="menu-lines"><i></i><i></i><i></i></span>
+        <span>Kategoriler</span>
+        <span class="chevron">⌄</span>
+      </button>
+      <div class="mega-menu" id="megaMenu">
+        <div class="mega-sidebar">
+          <button class="mega-tab active" data-mega="giyim">Giyim <span>›</span></button>
+          <button class="mega-tab" data-mega="ev">Ev &amp; Yaşam <span>›</span></button>
+          <button class="mega-tab" data-mega="elektronik">Elektronik <span>›</span></button>
+          <button class="mega-tab" data-mega="kozmetik">Kozmetik <span>›</span></button>
+          <button class="mega-tab" data-mega="ayakkabi">Ayakkabı &amp; Çanta <span>›</span></button>
+          <button class="mega-tab" data-mega="spor">Spor &amp; Outdoor <span>›</span></button>
+          <button class="mega-tab" data-mega="anne">Anne &amp; Bebek <span>›</span></button>
+          <button class="mega-tab" data-mega="market">Süpermarket <span>›</span></button>
+          <button class="mega-tab" data-mega="aksesuar">Saat &amp; Aksesuar <span>›</span></button>
+        </div>
+        <div class="mega-content">
+          <div class="mega-panel active" data-panel="giyim">
+            <div class="mega-title"><div><span class="eyebrow">KOLEKSİYON</span><h3>Giyim</h3><p>Tarzını tamamlayan yeni sezon ürünleri keşfet.</p></div><a href="category.html">Tüm Giyim →</a></div>
+            <div class="mega-columns">
+              <div><h4>Kadın</h4><a href="category.html">Elbise</a><a href="category.html">T-Shirt &amp; Bluz</a><a href="category.html">Pantolon</a><a href="category.html">Mont &amp; Kaban</a><a href="category.html">Etek</a><a href="category.html">Kadın Giyim</a></div>
+              <div><h4>Erkek</h4><a href="category.html">T-Shirt</a><a href="category.html">Gömlek</a><a href="category.html">Pantolon</a><a href="category.html">Mont &amp; Kaban</a><a href="category.html">Sweatshirt</a><a href="category.html">Erkek Giyim</a></div>
+              <div><h4>Çocuk</h4><a href="category.html">Kız Çocuk</a><a href="category.html">Erkek Çocuk</a><a href="category.html">Bebek Giyim</a><a href="category.html">Çocuk Ayakkabı</a><a href="category.html">Çocuk Aksesuar</a><a href="category.html">Çocuk Giyim</a></div>
+            </div>
+            <div class="mega-feature"><span>CREATIVE PICK</span><b>Yeni sezon giyim seçkisi</b><a href="category.html">Keşfet →</a></div>
+          </div>
+          <div class="mega-panel" data-panel="ev"><div class="mega-title"><div><span class="eyebrow">YAŞAM</span><h3>Ev &amp; Yaşam</h3><p>Evin için modern, işlevsel ve şık ürünler.</p></div><a href="category.html">Tümünü Gör →</a></div><div class="mega-columns"><div><h4>Ev Dekorasyonu</h4><a href="category.html">Dekoratif Ürünler</a><a href="category.html">Aydınlatma</a><a href="category.html">Duvar Dekoru</a></div><div><h4>Mutfak</h4><a href="category.html">Mutfak Gereçleri</a><a href="category.html">Sofra</a><a href="category.html">Elektrikli Mutfak</a></div><div><h4>Tekstil</h4><a href="category.html">Nevresim</a><a href="category.html">Havlu</a><a href="category.html">Perde</a></div></div></div>
+          <div class="mega-panel" data-panel="elektronik"><div class="mega-title"><div><span class="eyebrow">TEKNOLOJİ</span><h3>Elektronik</h3><p>Günlük hayatını güçlendiren teknoloji.</p></div><a href="category.html">Elektroniği Keşfet →</a></div><div class="mega-columns"><div><h4>Cihazlar</h4><a href="category.html">Telefon</a><a href="category.html">Bilgisayar</a><a href="category.html">Tablet</a></div><div><h4>Eğlence</h4><a href="category.html">TV &amp; Ses</a><a href="category.html">Kulaklık</a><a href="category.html">Oyun</a></div><div><h4>Aksesuar</h4><a href="category.html">Şarj</a><a href="category.html">Kablo</a><a href="category.html">Akıllı Ev</a></div></div></div>
+          <div class="mega-panel" data-panel="kozmetik"><div class="mega-title"><div><span class="eyebrow">BAKIM</span><h3>Kozmetik</h3><p>Güzellik ve kişisel bakım seçkileri.</p></div><a href="category.html">Kozmetiği Keşfet →</a></div><div class="mega-columns"><div><h4>Makyaj</h4><a href="category.html">Yüz</a><a href="category.html">Göz</a><a href="category.html">Dudak</a></div><div><h4>Cilt</h4><a href="category.html">Cilt Bakımı</a><a href="category.html">Güneş Bakımı</a><a href="category.html">Serumlar</a></div><div><h4>Saç &amp; Parfüm</h4><a href="category.html">Saç Bakımı</a><a href="category.html">Parfüm</a><a href="category.html">Kişisel Bakım</a></div></div></div>
+          <div class="mega-panel" data-panel="ayakkabi"><div class="mega-title"><div><span class="eyebrow">TAMAMLAYICI</span><h3>Ayakkabı &amp; Çanta</h3><p>Görünümünü tamamlayan parçalar.</p></div><a href="category.html">Tümünü Gör →</a></div><div class="mega-columns"><div><h4>Ayakkabı</h4><a href="category.html">Sneaker</a><a href="category.html">Günlük</a><a href="category.html">Spor</a></div><div><h4>Çanta</h4><a href="category.html">Omuz Çantası</a><a href="category.html">Sırt Çantası</a><a href="category.html">Cüzdan</a></div><div><h4>Seçkiler</h4><a href="category.html">Kadın</a><a href="category.html">Erkek</a><a href="category.html">Çocuk</a></div></div></div>
+          <div class="mega-panel" data-panel="spor"><div class="mega-title"><div><span class="eyebrow">AKTİF YAŞAM</span><h3>Spor &amp; Outdoor</h3><p>Hareket, performans ve keşif için.</p></div><a href="category.html">Sporu Keşfet →</a></div><div class="mega-columns"><div><h4>Fitness</h4><a href="category.html">Fitness Ekipmanı</a><a href="category.html">Yoga</a><a href="category.html">Ağırlık</a></div><div><h4>Outdoor</h4><a href="category.html">Kamp</a><a href="category.html">Trekking</a><a href="category.html">Outdoor Ekipman</a></div><div><h4>Spor Giyim</h4><a href="category.html">Koşu</a><a href="category.html">Spor Ayakkabı</a><a href="category.html">Spor Giyim</a></div></div></div>
+          <div class="mega-panel" data-panel="anne"><div class="mega-title"><div><span class="eyebrow">AİLE</span><h3>Anne &amp; Bebek</h3><p>Minikler ve ebeveynler için ihtiyaçlar.</p></div><a href="category.html">Tümünü Gör →</a></div><div class="mega-columns"><div><h4>Bebek</h4><a href="category.html">Bebek Giyim</a><a href="category.html">Bebek Bakım</a><a href="category.html">Bebek Arabası</a></div><div><h4>Çocuk</h4><a href="category.html">Oyuncak</a><a href="category.html">Çocuk Odası</a><a href="category.html">Çocuk Giyim</a></div><div><h4>Anne</h4><a href="category.html">Anne Bakım</a><a href="category.html">Emzirme</a><a href="category.html">Anne Ürünleri</a></div></div></div>
+          <div class="mega-panel" data-panel="market"><div class="mega-title"><div><span class="eyebrow">GÜNLÜK</span><h3>Süpermarket</h3><p>Günlük ihtiyaçlarını tek yerde tamamla.</p></div><a href="category.html">Markete Git →</a></div><div class="mega-columns"><div><h4>Gıda</h4><a href="category.html">Kahvaltılık</a><a href="category.html">Atıştırmalık</a><a href="category.html">Temel Gıda</a></div><div><h4>İçecek</h4><a href="category.html">Kahve</a><a href="category.html">Çay</a><a href="category.html">İçecek</a></div><div><h4>Ev</h4><a href="category.html">Temizlik</a><a href="category.html">Kağıt Ürünleri</a><a href="category.html">Evcil Hayvan</a></div></div></div>
+          <div class="mega-panel" data-panel="aksesuar"><div class="mega-title"><div><span class="eyebrow">DETAYLAR</span><h3>Saat &amp; Aksesuar</h3><p>Stilini küçük detaylarla tamamla.</p></div><a href="category.html">Aksesuarları Keşfet →</a></div><div class="mega-columns"><div><h4>Saat</h4><a href="category.html">Akıllı Saat</a><a href="category.html">Klasik Saat</a><a href="category.html">Spor Saat</a></div><div><h4>Takı</h4><a href="category.html">Kolye</a><a href="category.html">Bileklik</a><a href="category.html">Yüzük</a></div><div><h4>Aksesuar</h4><a href="category.html">Gözlük</a><a href="category.html">Cüzdan</a><a href="category.html">Diğer Aksesuarlar</a></div></div></div>
+        </div>
+      </div>
+    </div>
+    <a href="categories.html">Tüm Kategoriler</a>
+    <a href="#new-arrivals">Yeni Gelenler</a>
+    <a href="#best-sellers">Çok Satanlar</a>
+    <a href="stores.html">Mağazalar</a>
+    <a href="blog.html">Blog</a>
+    <a href="help.html">Yardım</a>
+    <a class="seller-link" href="seller.html">Mağaza Aç <span>↗</span></a>
+  </div>
+</nav><main class="container">
+<div class="home-shell">
+ <div class="home-promo"><span>⚡ <b>Creative Kampanyaları</b> · Günün seçili ürünlerinde özel fiyatlar</span><span>✓ Güvenli Ödeme</span><span>↗ Hızlı Teslimat</span></div>
+ <section class="home-hero">
+  <div class="copy">
+   <span class="kicker">✦ CREATIVE MARKETPLACE · 2026</span>
+   <h1>Aradığın her şey.<br><span>Tek yerde.</span></h1>
+   <p>Kadın, erkek, elektronik, ev yaşam, kozmetik ve daha fazlasını keşfet. Güvenilir mağazalardan yüz binlerce ürünü modern bir alışveriş deneyimiyle bul.</p>
+   <div class="hero-actions"><a class="primary" href="category.html">Alışverişe Başla →</a><a class="outline" href="seller.html">Mağazanı Aç</a></div>
+   <div class="hero-stat-row"><div class="hero-stat"><strong>10K+</strong><small>Mağaza</small></div><div class="hero-stat"><strong>500K+</strong><small>Ürün</small></div><div class="hero-stat"><strong>4.9/5</strong><small>Müşteri memnuniyeti</small></div></div>
+  </div>
+  <div class="hero-visual"><div class="market-device"><div class="market-top"><i></i><i></i><i></i></div><div class="market-content"><div class="market-tile"></div><div class="market-tile"></div><div class="market-tile"></div><div class="market-tile"></div></div></div></div>
+ </section>
+
+ <div class="service-strip">
+  <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5zM7 20a2 2 0 100-4 2 2 0 000 4zm11 0a2 2 0 100-4 2 2 0 000 4z"/></svg></div><div><b>Hızlı Teslimat</b><span>Binlerce üründe hızlı gönderim</span></div></div>
+  <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><div><b>Güvenli Alışveriş</b><span>Korunan ödeme deneyimi</span></div></div>
+  <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12a8 8 0 101.7-5M4 5v5h5"/></svg></div><div><b>Kolay İade</b><span>Basit ve şeffaf süreç</span></div></div>
+  <div class="service-item"><div class="service-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a4 4 0 01-4 4H9l-5 3v-7a4 4 0 01-1-3V7a4 4 0 014-4h10a4 4 0 014 4z"/><path d="M8 9h8M8 13h5"/></svg></div><div><b>7/24 Destek</b><span>Her zaman yanınızdayız</span></div></div>
+ </div>
+
+ <section class="section" id="best-sellers">
+  <div class="section-head"><div><span class="section-kicker">CREATIVE SELECTION</span><h2>Senin için seçtiklerimiz</h2></div><a class="muted" href="category.html">Tüm ürünleri gör →</a></div>
+  <div class="product-grid">
+    <article class="card product-card"><div class="product-img"><span class="badge">Creative Pick</span><button class="fav" aria-label="Favorilere ekle">♡</button><span>👕</span></div><div class="card-body"><small class="store-name">Nova Fashion · ✓ Doğrulanmış</small><b>Oversize Basic T-Shirt</b><div class="stars">★★★★★ <span class="muted">(248)</span></div><div class="price">₺499</div><button class="add-cart">Sepete Ekle</button></div></article>
+    <article class="card product-card"><div class="product-img"><span class="badge">Çok Tercih Edilen</span><button class="fav" aria-label="Favorilere ekle">♡</button><span>👟</span></div><div class="card-body"><small class="store-name">Urban Step · ✓ Doğrulanmış</small><b>Kadın Sneaker</b><div class="stars">★★★★★ <span class="muted">(381)</span></div><div class="price">₺1.299</div><button class="add-cart">Sepete Ekle</button></div></article>
+    <article class="card product-card"><div class="product-img"><span class="badge">Fiyat Performans</span><button class="fav" aria-label="Favorilere ekle">♡</button><span>◉</span></div><div class="card-body"><small class="store-name">TechPoint · ✓ Doğrulanmış</small><b>Kablosuz Kulaklık</b><div class="stars">★★★★★ <span class="muted">(512)</span></div><div class="price">₺1.799</div><button class="add-cart">Sepete Ekle</button></div></article>
+    <article class="card product-card"><div class="product-img"><span class="badge">Yeni</span><button class="fav" aria-label="Favorilere ekle">♡</button><span>✦</span></div><div class="card-body"><small class="store-name">Beauty Zone · ✓ Doğrulanmış</small><b>Cilt Bakım Seti</b><div class="stars">★★★★★ <span class="muted">(194)</span></div><div class="price">₺699</div><button class="add-cart">Sepete Ekle</button></div></article>
+  </div>
+</section>
+
+ <section class="section" id="new-arrivals">
+  <div class="section-head"><div><span class="section-kicker">BUGÜN CREATIVE'DE</span><h2>Keşfetmeye değer</h2></div><a class="muted" href="categories.html">Keşfet →</a></div>
+  <div class="discovery-grid">
+    <a class="discovery-card" href="stores.html"><span class="discovery-icon">◈</span><div><b>Yeni Mağazalar</b><small>Platforma yeni katılan satıcıları keşfet</small></div><span>→</span></a>
+    <a class="discovery-card" href="category.html"><span class="discovery-icon">✦</span><div><b>Yeni Gelenler</b><small>Yeni eklenen ürünleri ilk sen gör</small></div><span>→</span></a>
+    <a class="discovery-card" href="category.html"><span class="discovery-icon">↗</span><div><b>Çok Satanlar</b><small>Topluluğun en çok tercih ettikleri</small></div><span>→</span></a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="section-head"><h2>Popüler Markalar</h2><a class="muted" href="stores.html">Tüm mağazalar →</a></div>
+  <div class="brand-row"><a class="brand" href="store.html">NOVA</a><a class="brand" href="store.html">LUMI</a><a class="brand" href="store.html">TECH+</a><a class="brand" href="store.html">URBAN</a><a class="brand" href="store.html">MODO</a><a class="brand" href="store.html">CREA</a></div>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><h2>Kategorileri Keşfet</h2><a class="muted" href="categories.html">Tüm kategoriler →</a></div>
+  <div class="category-feature">
+   <div class="feature-panel"><h3>Kadın</h3><p>Yeni sezon moda, ayakkabı, çanta ve aksesuar.</p><a href="category.html">Keşfet →</a></div>
+   <div class="feature-panel"><h3>Elektronik</h3><p>Telefon, bilgisayar, aksesuar ve teknoloji.</p><a href="category.html">Keşfet →</a></div>
+   <div class="feature-panel"><h3>Ev & Yaşam</h3><p>Evin için akıllı ve şık çözümler.</p><a href="category.html">Keşfet →</a></div>
+   <div class="feature-panel"><h3>Kozmetik</h3><p>Bakım, güzellik ve günlük kişisel bakım.</p><a href="category.html">Keşfet →</a></div>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-head"><h2>Öne Çıkan Mağazalar</h2><a class="muted" href="stores.html">Tümünü Gör →</a></div>
+  <div class="store-row">
+   <a class="store" href="store.html"><div class="store-logo">N</div><b>Nova Fashion</b><div class="stars">★★★★★</div><small class="muted">2.480 ürün · Doğrulanmış</small></a>
+   <a class="store" href="store.html"><div class="store-logo">T</div><b>TechPoint</b><div class="stars">★★★★★</div><small class="muted">1.240 ürün · Doğrulanmış</small></a>
+   <a class="store" href="store.html"><div class="store-logo">H</div><b>HomeLab</b><div class="stars">★★★★★</div><small class="muted">860 ürün · Doğrulanmış</small></a>
+   <a class="store" href="store.html"><div class="store-logo">B</div><b>Beauty Zone</b><div class="stars">★★★★★</div><small class="muted">1.920 ürün · Doğrulanmış</small></a>
+   <a class="store" href="store.html"><div class="store-logo">S</div><b>Sportive+</b><div class="stars">★★★★★</div><small class="muted">730 ürün · Doğrulanmış</small></a>
+  </div>
+ </section>
+
+ <section class="banner" style="margin:28px 0;min-height:170px;display:flex;align-items:center;justify-content:space-between">
+  <div><span class="kicker">CREATIVE SELLER</span><h3 style="font-size:29px;margin-top:12px">Sen de mağazanı aç.</h3><p>Ürünlerini müşterilere ulaştır, satışlarını tek panelden yönet.</p></div>
+  <a class="primary" href="seller.html">Mağaza Aç →</a>
+ </section>
+</div>
+</main><footer class="footer"><div class="container footer-grid"><div><img src="assets/logo.svg" style="background:#fff;border-radius:10px;padding:5px;width:150px;box-shadow:0 10px 30px rgba(0,0,0,.18)"><p>Creative; işletmelerin mağaza açabildiği, üyelerin güvenle alışveriş yaptığı global teknoloji pazaryeri.</p></div><div><h4>Kurumsal</h4><a href="about.html">Hakkımızda</a><a href="contact.html">İletişim</a><a href="blog.html">Blog</a></div><div><h4>Alışveriş</h4><a href="categories.html">Kategoriler</a><a href="deals.html">Kampanyalar</a><a href="orders.html">Siparişlerim</a></div><div><h4>Satıcı</h4><a href="seller.html">Mağaza Aç</a><a href="seller-dashboard.html">Satıcı Paneli</a><a href="seller-guide.html">Satıcı Rehberi</a></div><div><h4>Destek</h4><a href="help.html">Yardım Merkezi</a><a href="returns.html">İade & Destek</a><a href="privacy.html">Gizlilik</a></div></div><div class="container footer-bottom"><span>© 2026 Creative Marketplace</span><span>Visa · Mastercard · PayPal · Güvenli Ödeme</span></div></footer><script src="assets/app.js"></script></body></html>
